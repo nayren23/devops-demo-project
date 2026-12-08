@@ -1,50 +1,28 @@
-# Building a DevOps CI/CD Pipeline Locally: GitHub, Jenkins, Maven, SonarQube, Docker, DockerHub, ArgoCD, Helm, Kubernetes, Prometheus, Grafana, Filebeat, OpenSearch, and Kibana
+# DevOps Demo Project — fork archivé
 
+Ce dépôt est une fourche (*fork*) de [`abdelbaki-bouzaienne/devops-demo-project`](https://github.com/abdelbaki-bouzaienne/devops-demo-project).
 
-![Flow Diagram](https://github.com/abdelbaki-bouzaienne/devops-demo-project/blob/main/devops-demo-project.gif)
+Le contenu et la documentation du projet d'origine sont conservés ici à titre de référence. Cette copie ne doit pas être interprétée comme une présentation d'un projet conçu intégralement par le propriétaire de ce fork, ni comme une déclaration de maîtrise personnelle de l'ensemble des outils mentionnés dans le dépôt d'origine.
 
-## Table of Contents
-- [Application Code](#application-code)
-- [Jenkins Pipeline Code](#jenkins-pipeline-code)
-- [ArgoCD Configuration File](#jenkins-server-terraform)
-- [Helm Charts](#helm-charts)
-- [Project Details](#project-details)
+## Contenu présent dans le dépôt d'origine
 
-## Application Code
-The `demo-java-app` directory contains the source code for the Demo Java Web Application. Dive into this directory to explore the implementations.
+Le projet source rassemble plusieurs éléments autour d'une chaîne CI/CD de démonstration :
 
-## Jenkins Pipeline Code
-In the `ci/Jenkins` directory, you'll find Jenkins pipeline script. These scripts automate the CI process, ensuring smooth integration of your application.
+- une application Java de démonstration dans `demo-java-app/` ;
+- des fichiers Jenkins et une configuration Docker Compose dans `ci/` ;
+- une configuration Argo CD dans `cd/argocd/` ;
+- des charts Helm dans `helm/` ;
+- un script de préparation de l'environnement dans `Preparation-script-devops-tools.sh` ;
+- des documents de présentation et un schéma d'architecture.
 
-## ArgoCD Configuration File
-Explore the `cd/argocd/argocd-basic.yaml` file to find configuration details of ArgoCD.
+Le dépôt d'origine décrit également un environnement de démonstration faisant intervenir des outils de build, de déploiement, de supervision et de journalisation. Pour les détails et les instructions de mise en œuvre, consulter directement le dépôt source et ses documents.
 
-## Helm charts
-The `helm` directory holds helm charts for deploying applications on Kubernetes.
+## Dépôt d'origine
 
-## Project Details
-🛠️ **Tools Explored:**
-- Jenkins, Sonarqube, Terraform, Kubectl, and more for CI/CD setup
-- Helm, Prometheus, and Grafana for Monitoring
-- Filebeat, Elasticsearch and Kibana for Logging 
-- ArgoCD for GitOps practices
+- Projet source : [abdelbaki-bouzaienne/devops-demo-project](https://github.com/abdelbaki-bouzaienne/devops-demo-project)
 
-🚢 **High-Level Overview:**
-- Jenkins deployment on Docker
-- Minikube Cluster creation using Docker as driver
-- Dockerhub repositories for image management
-- Helm charts for efficient monitoring and logging setup
-- GitOps with ArgoCD - the cherry on top!
+Les évolutions, la documentation de référence et les éventuelles corrections doivent être recherchées dans le dépôt d'origine.
 
-📈 **The journey covered everything from setting up tools to deploying demo java app, ensuring data persistence, and implementing CI/CD pipelines.**
+## État de cette copie
 
-## Getting Started
-To get started with this project, refer to our [comprehensive guide](https://github.com/abdelbaki-bouzaienne/devops-demo-project/blob/main/Projet_DevOps_EN_BuildCI_CDDevOpspipeline.pdf) that walks you through detailed steps.
-
-## Contributing
-We welcome contributions! If you have ideas for enhancements or find any issues, please open a pull request or file an issue.
-
-## License
-This project is licensed under the [MIT License](LICENSE).
-
-Happy Coding! 🚀
+Fork conservé à titre d'archive. Il n'est plus maintenu ici.
